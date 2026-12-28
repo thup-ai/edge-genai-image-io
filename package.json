@@ -1,0 +1,42 @@
+{
+  "name": "@thup-ai/edge-genai-image-io",
+  "version": "1.0.0",
+  "description": "Zero-dependency streaming Base64 JSON image extraction (with Gemini thinking-draft discard) and <300 KB streaming 4K PNG mask transcoding for 128 MB edge isolates.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./extract-base64": "./src/extract-base64-stream.ts",
+    "./png-mask": "./src/streaming-png-mask.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "gemini",
+    "openai",
+    "base64",
+    "streaming-json",
+    "png-mask",
+    "inpainting",
+    "r2",
+    "edge-computing",
+    "zero-dependency",
+    "typescript"
+  ],
+  "homepage": "https://thup.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thup-ai/edge-genai-image-io.git"
+  },
+  "license": "MIT"
+}
