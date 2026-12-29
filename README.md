@@ -1,3 +1,5 @@
+> **Merged & Archived**: This library has been consolidated into THUP.AI's flagship repository **[`thup-ai/thup-mcp`](https://github.com/thup-ai/thup-mcp)** (`import { extractBase64Image } from "@thup-ai/mcp/edge-io"`). All future updates, issues, and tests live there.
+
 # `@thup-ai/edge-genai-image-io`
 
 **Zero-dependency streaming Base64 JSON image extraction (with automatic Gemini thinking-draft discard) and <300 KB streaming 4K PNG mask transcoding for 128 MB edge isolates.**

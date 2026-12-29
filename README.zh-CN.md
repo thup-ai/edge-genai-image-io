@@ -1,3 +1,5 @@
+> **已合并归档**：本引擎已合并进 THUP.AI 开源主力仓库 **[`thup-ai/thup-mcp`](https://github.com/thup-ai/thup-mcp)**（子路径导出：`@thup-ai/mcp/edge-io`），后续维护与更新请移步主力仓。
+
 # `@thup-ai/edge-genai-image-io`
 
 **专为 128 MB 边缘隔离环境（如 Cloudflare Workers）打造的零依赖图像 I/O 工具库：流式提取 64 MB Gemini/OpenAI Base64 JSON 大图（支持自动丢弃 Gemini Thinking 草稿图）+ <300 KB 峰值内存 4K PNG 蒙版流式互转。**
